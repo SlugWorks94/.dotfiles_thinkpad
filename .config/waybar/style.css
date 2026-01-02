@@ -1,0 +1,74 @@
+* {
+/* `otf-font-awesome` is required to be installed for icons */
+  font-family: FontAwesome, Noto, Roboto, sans-serif;
+  font-size: 14px;
+  padding: 0px;
+  margin: 0px;
+  min-height: 0px;
+}
+
+window#waybar {
+  background-color: transparent;
+  border-bottom: transparent;
+  color: #fff;
+	transition-property: background-color;
+  transition-duration: .5s;
+}
+
+window#waybar.hidden {
+	opacity: 0.2;
+}
+
+/* Module groups */
+#workspaces,
+.modules-left,
+.modules-right { 
+  color: #b8b8b8;
+  padding: 4px 10px;
+  margin: 4px 16px;
+}
+
+#workspaces button {
+  color: #fff;
+  padding: 0 7px;
+  font-size: 15px;
+}
+
+#workspaces button.active {
+  color: #fff;
+}
+
+#workspaces button.empty {
+  color: #5e5e5e;
+}
+
+/* Modules-Left */
+
+#custom-system,
+#clock {
+  padding: 0 7px;
+}
+
+#clock {
+  font-family: JetBrainsMono;
+  font-weight: 400;
+}
+
+#custom-system {
+  font-size: 16px;
+}
+
+/* Modules-Right */
+#pulseaudio,
+#network,
+#custom-system_stats,
+#custom-bluetooth,
+#backlight,
+#battery {
+  padding: 0px 7px;
+  font-size: 16px;
+}
+
+label:focus {
+  background-color: #000000;
+}

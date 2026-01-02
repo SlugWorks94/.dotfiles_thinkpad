@@ -1,0 +1,293 @@
+{"level":30,"time":"2025-11-26T17:17:29.626Z","msg":"[startup_config] Set Windows Application User Model ID (AUMID) {\"AUMID\":\"org.whispersystems.signal-desktop\"}"}
+{"level":30,"time":"2025-11-26T17:17:29.646Z","msg":"[base_config] config/get: Successfully read user config file"}
+{"level":30,"time":"2025-11-26T17:17:29.715Z","msg":"[base_config] config/get: Successfully read ephemeral config file"}
+{"level":30,"time":"2025-11-26T17:17:29.770Z","msg":"[app/main] making app single instance"}
+{"level":30,"time":"2025-11-26T17:17:30.156Z","msg":"[app/main] got fast localeOverride setting null"}
+{"level":30,"time":"2025-11-26T17:17:30.157Z","msg":"[app/main] app.ready: hour cycle preference: UnknownPreference"}
+{"level":30,"time":"2025-11-26T17:17:30.157Z","msg":"[app/main] app.ready: preferred system locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:30.157Z","msg":"[app/main] locale: Supported locales: af-ZA, ar, az-AZ, bg-BG, bn-BD, bs-BA, ca, cs, da, de, el, en, es, et-EE, eu, fa-IR, fi, fr, ga-IE, gl-ES, gu-IN, he, hi-IN, hr-HR, hu, id, it, ja, ka-GE, kk-KZ, km-KH, kn-IN, ko, ky-KG, lt-LT, lv-LV, mk-MK, ml-IN, mr-IN, ms, my, nb, nl, pa-IN, pl, pt-BR, pt-PT, ro-RO, ru, sk-SK, sl-SI, sq-AL, sr, sv, sw, ta-IN, te-IN, th, tl-PH, tr, ug, uk-UA, ur, vi, yue, zh-CN, zh-HK, zh-Hant"}
+{"level":30,"time":"2025-11-26T17:17:30.157Z","msg":"[app/main] locale: Preferred locales: en-US, en"}
+{"level":30,"time":"2025-11-26T17:17:30.158Z","msg":"[app/main] locale: Locale Override: null"}
+{"level":30,"time":"2025-11-26T17:17:30.159Z","msg":"[app/main] locale: Matched locale: en"}
+{"level":40,"time":"2025-11-26T17:17:30.194Z","msg":"[setupI18nMain] intl.onWarn [@formatjs/intl] \"defaultRichTextElements\" was specified but \"message\" was not pre-compiled. \nPlease consider using \"@formatjs/cli\" to pre-compile your messages for performance.\nFor more details see https://formatjs.github.io/docs/getting-started/message-distribution"}
+{"level":30,"time":"2025-11-26T17:17:30.194Z","msg":"[app/main] locale: Text info direction for en: ltr"}
+{"level":30,"time":"2025-11-26T17:17:30.194Z","msg":"[app/main] getSQLKey: using legacy key"}
+{"level":30,"time":"2025-11-26T17:17:30.195Z","msg":"[SystemTraySettingCache] getSystemTraySetting got value DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:17:30.195Z","msg":"[SystemTraySettingCache] getSystemTraySetting returning DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:17:30.196Z","msg":"[app/main] app ready"}
+{"level":30,"time":"2025-11-26T17:17:30.196Z","msg":"[app/main] starting version 7.80.0"}
+{"level":30,"time":"2025-11-26T17:17:30.196Z","msg":"[app/main] media access status [object Undefined] [object Undefined] [object Undefined]"}
+{"level":30,"time":"2025-11-26T17:17:30.198Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:30.205Z","msg":"[app/main] MainSQL: updateSchema:\n  Current user_version: 1450;\n  Most recent db schema: 1540;\n  SQLite version: 3.50.4;\n  SQLCipher version: 4.10.0 community;\n  (deprecated) schema_version: 569;\n"}
+{"level":30,"time":"2025-11-26T17:17:30.207Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:17:30.208Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:30.208Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:17:30.208Z","msg":"[app/main] visibleOnAnyScreen(window): x=12, y=42, width=1256, height=666"}
+{"level":30,"time":"2025-11-26T17:17:30.208Z","msg":"[app/main] visibleOnAnyScreen(display #63): x=0, y=0, width=1280, height=720"}
+{"level":30,"time":"2025-11-26T17:17:30.208Z","msg":"[app/main] Initializing BrowserWindow config: {\"show\":false,\"width\":1256,\"height\":666,\"minWidth\":300,\"minHeight\":200,\"autoHideMenuBar\":false,\"titleBarStyle\":\"default\",\"backgroundColor\":\"#121212\",\"webPreferences\":{\"devTools\":false,\"spellcheck\":true,\"enablePreferredSizeMode\":true,\"nodeIntegration\":false,\"nodeIntegrationInWorker\":false,\"sandbox\":false,\"contextIsolation\":true,\"preload\":\"[REDACTED]/preload.wrapper.js\"},\"icon\":\"[REDACTED]/images/signal-logo-desktop-linux.png\",\"x\":12,\"y\":42}"}
+{"level":30,"time":"2025-11-26T17:17:30.239Z","msg":"[spell_check] spellcheck: user locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:30.239Z","msg":"[spell_check] spellcheck: available spellchecker languages: [\"af\",\"bg\",\"ca\",\"cs\",\"cy\",\"da\",\"de\",\"de-DE\",\"el\",\"en\",\"en-AU\",\"en-CA\",\"en-GB\",\"en-GB-oxendict\",\"en-US\",\"es\",\"es-419\",\"es-AR\",\"es-ES\",\"es-MX\",\"es-US\",\"et\",\"fa\",\"fo\",\"fr\",\"fr-FR\",\"he\",\"hi\",\"hr\",\"hu\",\"hy\",\"id\",\"it\",\"it-IT\",\"ko\",\"lt\",\"lv\",\"nb\",\"nl\",\"pl\",\"pt\",\"pt-BR\",\"pt-PT\",\"ro\",\"ru\",\"sh\",\"sk\",\"sl\",\"sq\",\"sr\",\"sv\",\"ta\",\"tg\",\"tr\",\"uk\",\"vi\"]"}
+{"level":30,"time":"2025-11-26T17:17:30.239Z","msg":"[spell_check] spellcheck: setting languages to: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1460)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1470)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1480)] Removed 0 duplicate all chats chat folders"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1480)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1490)] Removed 0 notification profiles with non-lowercase ids"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1490)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1500)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1510)] Updated 0 all chats chat folders"}
+{"level":30,"time":"2025-11-26T17:17:30.240Z","msg":"[app/main] MainSQL: [updateSchema(1510)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.338Z","msg":"[app/main] MainSQL: [updateSchema(1520)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.570Z","msg":"[app/main] MainSQL: [updateSchema(1530)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.572Z","msg":"[app/main] MainSQL: [updateSchema(1540)] success"}
+{"level":30,"time":"2025-11-26T17:17:30.636Z","msg":"[app/main] MainSQL: updateSchema: optimize took 54ms"}
+{"level":30,"time":"2025-11-26T17:17:31.009Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:31.579Z","msg":"[app/main] main window webContents did-finish-load"}
+{"level":30,"time":"2025-11-26T17:17:31.580Z","msg":"[app/main] showing main window"}
+{"level":30,"time":"2025-11-26T17:17:31.585Z","msg":"[SystemTrayService] System tray service: created"}
+{"level":30,"time":"2025-11-26T17:17:31.585Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was not a window, and now there is"}
+{"level":30,"time":"2025-11-26T17:17:31.585Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:17:31.585Z","msg":"[app/main] Begin ensuring permissions"}
+{"level":30,"time":"2025-11-26T17:17:31.586Z","msg":"[app/main] Ensuring file permissions for 4 files"}
+{"level":30,"time":"2025-11-26T17:17:31.587Z","msg":"[app/main] Finish ensuring permissions in 2ms"}
+{"level":30,"time":"2025-11-26T17:17:31.615Z","msg":"[attachments] deleteAllBadges: deleted 0 files"}
+{"level":30,"time":"2025-11-26T17:17:31.624Z","msg":"[app/main] MainSQL: removeKnownStickers: About to iterate through 219 stickers"}
+{"level":30,"time":"2025-11-26T17:17:31.625Z","msg":"[app/main] MainSQL: removeKnownStickers: Done processing 219 stickers"}
+{"level":30,"time":"2025-11-26T17:17:31.625Z","msg":"[attachments] deleteAllStickers: deleted 0 files"}
+{"level":30,"time":"2025-11-26T17:17:31.626Z","msg":"[app/main] MainSQL: removeKnownDraftAttachments: About to iterate through 79 conversations"}
+{"level":30,"time":"2025-11-26T17:17:31.628Z","msg":"[app/main] MainSQL: removeKnownDraftAttachments: Done processing 79 conversations"}
+{"level":30,"time":"2025-11-26T17:17:31.628Z","msg":"[attachments] deleteAllDraftAttachments: deleted 0 files"}
+{"level":30,"time":"2025-11-26T17:17:31.642Z","msg":"[attachment_channel] cleanupOrphanedAttachments: found 412 attachments on disk"}
+{"level":30,"time":"2025-11-26T17:17:31.648Z","msg":"[attachment_channel] cleanupOrphanedAttachments: found 0 downloads on disk"}
+{"level":30,"time":"2025-11-26T17:17:31.649Z","msg":"[app/main] MainSQL: getKnownConversationAttachments: About to iterate through 79"}
+{"level":30,"time":"2025-11-26T17:17:31.650Z","msg":"[app/main] MainSQL: getKnownConversationAttachments: Done processing"}
+{"level":30,"time":"2025-11-26T17:17:31.650Z","msg":"[attachment_channel] cleanupOrphanedAttachments: Got 5 conversation attachments, 408 remain"}
+{"level":40,"time":"2025-11-26T17:17:31.650Z","msg":"[attachment_channel] cleanupOrphanedAttachments: 1 conversation attachments were not found on disk"}
+{"level":30,"time":"2025-11-26T17:17:31.651Z","msg":"[attachment_channel] cleanupOrphanedAttachments: found 0 known downloads, 0 remain"}
+{"level":30,"time":"2025-11-26T17:17:31.651Z","msg":"[attachment_channel] cleanupOrphanedAttachments: took 38ms"}
+{"level":30,"time":"2025-11-26T17:17:31.652Z","msg":"[app/main] MainSQL: pageMessages(e753e8affd70dd95): Starting iteration through 10739 messages"}
+{"level":50,"time":"2025-11-26T17:17:31.757Z","msg":"[app/main] [updater] Error starting update checks: Error: ENOENT: no such file or directory, watch '/usr/lib/signal-desktop/.signal-postinst'\n    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)\n    at watch (node:fs:2549:36)\n    at initLinux ([REDACTED]/ts/updater/linux.main.js:93:28)\n    at Object.start ([REDACTED]/ts/updater/index.main.js:65:37)\n    at IpcMainImpl.readyForUpdates ([REDACTED]/app/main.main.js:829:19)\n    at Object.onceWrapper (node:events:634:26)\n    at IpcMainImpl.emit (node:events:519:28)\n    at Session.<anonymous> (node:electron/js2c/browser_init:2:106616)\n    at Session.emit (node:events:519:28)"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] App loaded - time: 1604"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] SQL init - time: 446"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] Preload Compile - time: 171"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] Preload - time: 493"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] WebSocket connect - time: -1764177451490"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] Processed count: 0"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] Messages per second: 0"}
+{"level":30,"time":"2025-11-26T17:17:31.799Z","msg":"[app/main] Top 10 queries by cumulative duration (ms) over last 1159ms during 'App Load': getKnownMessageAttachments: cumulative 47.73 | average: 23.86 | max: 31.43 | count: 2 ||| createOrUpdateItem: cumulative 16.28 | average: 3.26 | max: 3.45 | count: 5 ||| getAllKyberPreKeys: cumulative 10.91 | average: 10.91 | max: 10.91 | count: 1 ||| updateConversations: cumulative 4.21 | average: 4.21 | max: 4.21 | count: 1 ||| createAllChatsChatFolder: cumulative 3.75 | average: 3.75 | max: 3.75 | count: 1 ||| removeItemById: cumulative 3.44 | average: 1.72 | max: 3.24 | count: 2 ||| getAllStickers: cumulative 2.88 | average: 2.88 | max: 2.88 | count: 1 ||| getKnownConversationAttachments: cumulative 2.27 | average: 2.27 | max: 2.27 | count: 1 ||| removeKnownStickers: cumulative 2.09 | average: 2.09 | max: 2.09 | count: 1 ||| removeKnownDraftAttachments: cumulative 1.75 | average: 1.75 | max: 1.75 | count: 1; Total cumulative duration of all SQL queries during this epoch: 112.87ms"}
+{"level":30,"time":"2025-11-26T17:17:31.844Z","msg":"[PreventDisplaySleepService] Prevent display sleep service: allowing display sleep"}
+{"level":40,"time":"2025-11-26T17:17:31.848Z","msg":"[OptionalResourceService] emoji-index-en.json is no longer valid on disk"}
+{"level":30,"time":"2025-11-26T17:17:31.976Z","msg":"[createHTTPSAgent] createHTTPSAgent.createConnection(updates2.signal.org): connected to IPv6 addr after 71ms (attempts v4=0 v6=1)"}
+{"level":30,"time":"2025-11-26T17:17:32.129Z","msg":"[app/main] Updating BrowserWindow config: {\"maximized\":true,\"autoHideMenuBar\":false,\"fullscreen\":false,\"width\":621,\"height\":660,\"x\":0,\"y\":0}"}
+{"level":30,"time":"2025-11-26T17:17:32.132Z","msg":"[base_config] config/set: Saving ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:17:32.145Z","msg":"[base_config] config/set: Saved ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:17:32.450Z","msg":"[app/main] MainSQL: finishPageMessages(e753e8affd70dd95): reached the end after processing 10739 messages"}
+{"level":30,"time":"2025-11-26T17:17:32.450Z","msg":"[attachment_channel] cleanupOrphanedAttachments: 444 attachments and       785 downloads found on disk"}
+{"level":40,"time":"2025-11-26T17:17:32.450Z","msg":"[attachment_channel] cleanupOrphanedAttachments: 36 message attachments were not found on disk"}
+{"level":30,"time":"2025-11-26T17:17:32.451Z","msg":"[attachments] deleteAll: deleted 0 files"}
+{"level":30,"time":"2025-11-26T17:17:32.451Z","msg":"[attachments] deleteAllDownloads: deleted 0 files"}
+{"level":30,"time":"2025-11-26T17:17:32.451Z","msg":"[attachment_channel] deleteOrphanedAttachments: took 800ms"}
+{"level":30,"time":"2025-11-26T17:17:50.488Z","msg":"[app/main] close event {\"readyForShutdown\":false,\"shouldQuit\":false}"}
+{"level":30,"time":"2025-11-26T17:17:50.488Z","msg":"[app/main] maybeRequestCloseConfirmation: Checking to see if close confirmation is needed"}
+{"level":30,"time":"2025-11-26T17:17:50.490Z","msg":"[app/main] maybeRequestCloseConfirmation: Response received"}
+{"level":30,"time":"2025-11-26T17:17:50.499Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:17:50.499Z","msg":"[app/main] requestShutdown: Requesting close of mainWindow..."}
+{"level":30,"time":"2025-11-26T17:17:50.515Z","msg":"[app/main] requestShutdown: Response received"}
+{"level":30,"time":"2025-11-26T17:17:50.533Z","msg":"[app/main] before-quit event {\"readyForShutdown\":true,\"shouldQuit\":false,\"hasEventBeenPrevented\":false,\"windowCount\":1,\"mainWindowExists\":true,\"mainWindowIsFullScreen\":false}"}
+{"level":30,"time":"2025-11-26T17:17:50.533Z","msg":"[SystemTrayService] System tray service: markShouldQuit"}
+{"level":30,"time":"2025-11-26T17:17:50.534Z","msg":"[app/main] close event {\"readyForShutdown\":true,\"shouldQuit\":true}"}
+{"level":30,"time":"2025-11-26T17:17:50.536Z","msg":"[app/main] main window closed event"}
+{"level":30,"time":"2025-11-26T17:17:50.536Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was a window, and now there is not"}
+{"level":30,"time":"2025-11-26T17:17:50.536Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:17:50.536Z","msg":"[app/main] will-quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
+{"level":30,"time":"2025-11-26T17:17:50.537Z","msg":"[app/main] quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
+{"level":30,"time":"2025-11-26T17:17:56.693Z","msg":"[startup_config] Set Windows Application User Model ID (AUMID) {\"AUMID\":\"org.whispersystems.signal-desktop\"}"}
+{"level":30,"time":"2025-11-26T17:17:56.709Z","msg":"[base_config] config/get: Successfully read user config file"}
+{"level":30,"time":"2025-11-26T17:17:56.765Z","msg":"[base_config] config/get: Successfully read ephemeral config file"}
+{"level":30,"time":"2025-11-26T17:17:56.811Z","msg":"[app/main] making app single instance"}
+{"level":30,"time":"2025-11-26T17:17:56.985Z","msg":"[app/main] got fast localeOverride setting null"}
+{"level":30,"time":"2025-11-26T17:17:56.986Z","msg":"[app/main] app.ready: hour cycle preference: UnknownPreference"}
+{"level":30,"time":"2025-11-26T17:17:56.986Z","msg":"[app/main] app.ready: preferred system locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:56.986Z","msg":"[app/main] locale: Supported locales: af-ZA, ar, az-AZ, bg-BG, bn-BD, bs-BA, ca, cs, da, de, el, en, es, et-EE, eu, fa-IR, fi, fr, ga-IE, gl-ES, gu-IN, he, hi-IN, hr-HR, hu, id, it, ja, ka-GE, kk-KZ, km-KH, kn-IN, ko, ky-KG, lt-LT, lv-LV, mk-MK, ml-IN, mr-IN, ms, my, nb, nl, pa-IN, pl, pt-BR, pt-PT, ro-RO, ru, sk-SK, sl-SI, sq-AL, sr, sv, sw, ta-IN, te-IN, th, tl-PH, tr, ug, uk-UA, ur, vi, yue, zh-CN, zh-HK, zh-Hant"}
+{"level":30,"time":"2025-11-26T17:17:56.986Z","msg":"[app/main] locale: Preferred locales: en-US, en"}
+{"level":30,"time":"2025-11-26T17:17:56.986Z","msg":"[app/main] locale: Locale Override: null"}
+{"level":30,"time":"2025-11-26T17:17:56.988Z","msg":"[app/main] locale: Matched locale: en"}
+{"level":40,"time":"2025-11-26T17:17:57.008Z","msg":"[setupI18nMain] intl.onWarn [@formatjs/intl] \"defaultRichTextElements\" was specified but \"message\" was not pre-compiled. \nPlease consider using \"@formatjs/cli\" to pre-compile your messages for performance.\nFor more details see https://formatjs.github.io/docs/getting-started/message-distribution"}
+{"level":30,"time":"2025-11-26T17:17:57.008Z","msg":"[app/main] locale: Text info direction for en: ltr"}
+{"level":30,"time":"2025-11-26T17:17:57.008Z","msg":"[app/main] getSQLKey: using legacy key"}
+{"level":30,"time":"2025-11-26T17:17:57.009Z","msg":"[SystemTraySettingCache] getSystemTraySetting got value DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:17:57.009Z","msg":"[SystemTraySettingCache] getSystemTraySetting returning DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:17:57.010Z","msg":"[app/main] app ready"}
+{"level":30,"time":"2025-11-26T17:17:57.010Z","msg":"[app/main] starting version 7.80.0"}
+{"level":30,"time":"2025-11-26T17:17:57.010Z","msg":"[app/main] media access status [object Undefined] [object Undefined] [object Undefined]"}
+{"level":30,"time":"2025-11-26T17:17:57.011Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:57.018Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:17:57.019Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:57.019Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:17:57.019Z","msg":"[app/main] visibleOnAnyScreen(window): x=0, y=0, width=621, height=660"}
+{"level":30,"time":"2025-11-26T17:17:57.019Z","msg":"[app/main] visibleOnAnyScreen(display #63): x=0, y=0, width=1280, height=720"}
+{"level":30,"time":"2025-11-26T17:17:57.019Z","msg":"[app/main] Initializing BrowserWindow config: {\"show\":false,\"width\":621,\"height\":660,\"minWidth\":300,\"minHeight\":200,\"autoHideMenuBar\":false,\"titleBarStyle\":\"default\",\"backgroundColor\":\"#121212\",\"webPreferences\":{\"devTools\":false,\"spellcheck\":true,\"enablePreferredSizeMode\":true,\"nodeIntegration\":false,\"nodeIntegrationInWorker\":false,\"sandbox\":false,\"contextIsolation\":true,\"preload\":\"[REDACTED]/preload.wrapper.js\"},\"icon\":\"[REDACTED]/images/signal-logo-desktop-linux.png\",\"x\":0,\"y\":0}"}
+{"level":30,"time":"2025-11-26T17:17:57.039Z","msg":"[spell_check] spellcheck: user locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:57.039Z","msg":"[spell_check] spellcheck: available spellchecker languages: [\"af\",\"bg\",\"ca\",\"cs\",\"cy\",\"da\",\"de\",\"de-DE\",\"el\",\"en\",\"en-AU\",\"en-CA\",\"en-GB\",\"en-GB-oxendict\",\"en-US\",\"es\",\"es-419\",\"es-AR\",\"es-ES\",\"es-MX\",\"es-US\",\"et\",\"fa\",\"fo\",\"fr\",\"fr-FR\",\"he\",\"hi\",\"hr\",\"hu\",\"hy\",\"id\",\"it\",\"it-IT\",\"ko\",\"lt\",\"lv\",\"nb\",\"nl\",\"pl\",\"pt\",\"pt-BR\",\"pt-PT\",\"ro\",\"ru\",\"sh\",\"sk\",\"sl\",\"sq\",\"sr\",\"sv\",\"ta\",\"tg\",\"tr\",\"uk\",\"vi\"]"}
+{"level":30,"time":"2025-11-26T17:17:57.039Z","msg":"[spell_check] spellcheck: setting languages to: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:17:57.267Z","msg":"[app/main] MainSQL: updateSchema:\n  Current user_version: 1540;\n  Most recent db schema: 1540;\n  SQLite version: 3.50.4;\n  SQLCipher version: 4.10.0 community;\n  (deprecated) schema_version: 581;\n"}
+{"level":30,"time":"2025-11-26T17:17:57.584Z","msg":"[app/main] Updating BrowserWindow config: {\"maximized\":true,\"autoHideMenuBar\":false,\"fullscreen\":false,\"width\":1256,\"height\":660,\"x\":0,\"y\":0}"}
+{"level":30,"time":"2025-11-26T17:17:57.585Z","msg":"[base_config] config/set: Saving ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:17:57.596Z","msg":"[base_config] config/set: Saved ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:17:57.598Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:17:58.087Z","msg":"[app/main] main window webContents did-finish-load"}
+{"level":30,"time":"2025-11-26T17:17:58.088Z","msg":"[app/main] showing main window"}
+{"level":30,"time":"2025-11-26T17:17:58.093Z","msg":"[SystemTrayService] System tray service: created"}
+{"level":30,"time":"2025-11-26T17:17:58.093Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was not a window, and now there is"}
+{"level":30,"time":"2025-11-26T17:17:58.093Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:17:58.093Z","msg":"[app/main] Begin ensuring permissions"}
+{"level":30,"time":"2025-11-26T17:17:58.095Z","msg":"[app/main] Ensuring file permissions for 4 files"}
+{"level":30,"time":"2025-11-26T17:17:58.096Z","msg":"[app/main] Finish ensuring permissions in 3ms"}
+{"level":30,"time":"2025-11-26T17:17:58.208Z","msg":"[PreventDisplaySleepService] Prevent display sleep service: allowing display sleep"}
+{"level":40,"time":"2025-11-26T17:17:58.211Z","msg":"[OptionalResourceService] loaded emoji-index-en.json from disk"}
+{"level":50,"time":"2025-11-26T17:17:58.225Z","msg":"[app/main] [updater] Error starting update checks: Error: ENOENT: no such file or directory, watch '/usr/lib/signal-desktop/.signal-postinst'\n    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)\n    at watch (node:fs:2549:36)\n    at initLinux ([REDACTED]/ts/updater/linux.main.js:93:28)\n    at Object.start ([REDACTED]/ts/updater/index.main.js:65:37)\n    at IpcMainImpl.readyForUpdates ([REDACTED]/app/main.main.js:829:19)\n    at Object.onceWrapper (node:events:634:26)\n    at IpcMainImpl.emit (node:events:519:28)\n    at Session.<anonymous> (node:electron/js2c/browser_init:2:106616)\n    at Session.emit (node:events:519:28)"}
+{"level":30,"time":"2025-11-26T17:17:58.226Z","msg":"[app/main] App loaded - time: 1217"}
+{"level":30,"time":"2025-11-26T17:17:58.226Z","msg":"[app/main] SQL init - time: 279"}
+{"level":30,"time":"2025-11-26T17:17:58.226Z","msg":"[app/main] Preload Compile - time: 168"}
+{"level":30,"time":"2025-11-26T17:17:58.226Z","msg":"[app/main] Preload - time: 462"}
+{"level":30,"time":"2025-11-26T17:17:58.227Z","msg":"[app/main] WebSocket connect - time: -1764177478048"}
+{"level":30,"time":"2025-11-26T17:17:58.227Z","msg":"[app/main] Processed count: 0"}
+{"level":30,"time":"2025-11-26T17:17:58.227Z","msg":"[app/main] Messages per second: 0"}
+{"level":30,"time":"2025-11-26T17:17:58.227Z","msg":"[app/main] Top 10 queries by cumulative duration (ms) over last 940ms during 'App Load': createOrUpdateItem: cumulative 16.04 | average: 5.35 | max: 10.21 | count: 3 ||| getAllStories: cumulative 2.53 | average: 2.53 | max: 2.53 | count: 1 ||| getAllConversations: cumulative 1.5 | average: 1.5 | max: 1.5 | count: 1 ||| getAllStickers: cumulative 1.37 | average: 1.37 | max: 1.37 | count: 1 ||| getMessagesUnexpectedlyMissingExpirationStartTimestamp: cumulative 1.06 | average: 1.06 | max: 1.06 | count: 1 ||| cleanupCallHistoryMessages: cumulative 1.04 | average: 1.04 | max: 1.04 | count: 1 ||| getAllStoryDistributionsWithMembers: cumulative 1.03 | average: 1.03 | max: 1.03 | count: 1 ||| getItemById: cumulative 0.85 | average: 0.17 | max: 0.35 | count: 5 ||| getJobsInQueue: cumulative 0.72 | average: 0.07 | max: 0.2 | count: 10 ||| getAllIdentityKeys: cumulative 0.64 | average: 0.64 | max: 0.64 | count: 1; Total cumulative duration of all SQL queries during this epoch: 32.91ms"}
+{"level":30,"time":"2025-11-26T17:22:56.151Z","msg":"[app/main] close event {\"readyForShutdown\":false,\"shouldQuit\":false}"}
+{"level":30,"time":"2025-11-26T17:22:56.151Z","msg":"[app/main] maybeRequestCloseConfirmation: Checking to see if close confirmation is needed"}
+{"level":30,"time":"2025-11-26T17:22:56.153Z","msg":"[app/main] maybeRequestCloseConfirmation: Response received"}
+{"level":30,"time":"2025-11-26T17:22:56.155Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:22:56.155Z","msg":"[app/main] requestShutdown: Requesting close of mainWindow..."}
+{"level":30,"time":"2025-11-26T17:22:56.165Z","msg":"[app/main] requestShutdown: Response received"}
+{"level":30,"time":"2025-11-26T17:22:56.188Z","msg":"[app/main] before-quit event {\"readyForShutdown\":true,\"shouldQuit\":false,\"hasEventBeenPrevented\":false,\"windowCount\":1,\"mainWindowExists\":true,\"mainWindowIsFullScreen\":false}"}
+{"level":30,"time":"2025-11-26T17:22:56.188Z","msg":"[SystemTrayService] System tray service: markShouldQuit"}
+{"level":30,"time":"2025-11-26T17:22:56.188Z","msg":"[app/main] close event {\"readyForShutdown\":true,\"shouldQuit\":true}"}
+{"level":30,"time":"2025-11-26T17:22:56.191Z","msg":"[app/main] main window closed event"}
+{"level":30,"time":"2025-11-26T17:22:56.192Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was a window, and now there is not"}
+{"level":30,"time":"2025-11-26T17:22:56.192Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:22:56.192Z","msg":"[app/main] will-quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
+{"level":30,"time":"2025-11-26T17:22:56.192Z","msg":"[app/main] quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
+{"level":30,"time":"2025-11-26T17:22:59.533Z","msg":"[startup_config] Set Windows Application User Model ID (AUMID) {\"AUMID\":\"org.whispersystems.signal-desktop\"}"}
+{"level":30,"time":"2025-11-26T17:22:59.548Z","msg":"[base_config] config/get: Successfully read user config file"}
+{"level":30,"time":"2025-11-26T17:22:59.605Z","msg":"[base_config] config/get: Successfully read ephemeral config file"}
+{"level":30,"time":"2025-11-26T17:22:59.651Z","msg":"[app/main] making app single instance"}
+{"level":30,"time":"2025-11-26T17:22:59.836Z","msg":"[app/main] got fast localeOverride setting null"}
+{"level":30,"time":"2025-11-26T17:22:59.837Z","msg":"[app/main] app.ready: hour cycle preference: UnknownPreference"}
+{"level":30,"time":"2025-11-26T17:22:59.837Z","msg":"[app/main] app.ready: preferred system locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:22:59.837Z","msg":"[app/main] locale: Supported locales: af-ZA, ar, az-AZ, bg-BG, bn-BD, bs-BA, ca, cs, da, de, el, en, es, et-EE, eu, fa-IR, fi, fr, ga-IE, gl-ES, gu-IN, he, hi-IN, hr-HR, hu, id, it, ja, ka-GE, kk-KZ, km-KH, kn-IN, ko, ky-KG, lt-LT, lv-LV, mk-MK, ml-IN, mr-IN, ms, my, nb, nl, pa-IN, pl, pt-BR, pt-PT, ro-RO, ru, sk-SK, sl-SI, sq-AL, sr, sv, sw, ta-IN, te-IN, th, tl-PH, tr, ug, uk-UA, ur, vi, yue, zh-CN, zh-HK, zh-Hant"}
+{"level":30,"time":"2025-11-26T17:22:59.837Z","msg":"[app/main] locale: Preferred locales: en-US, en"}
+{"level":30,"time":"2025-11-26T17:22:59.837Z","msg":"[app/main] locale: Locale Override: null"}
+{"level":30,"time":"2025-11-26T17:22:59.839Z","msg":"[app/main] locale: Matched locale: en"}
+{"level":40,"time":"2025-11-26T17:22:59.869Z","msg":"[setupI18nMain] intl.onWarn [@formatjs/intl] \"defaultRichTextElements\" was specified but \"message\" was not pre-compiled. \nPlease consider using \"@formatjs/cli\" to pre-compile your messages for performance.\nFor more details see https://formatjs.github.io/docs/getting-started/message-distribution"}
+{"level":30,"time":"2025-11-26T17:22:59.870Z","msg":"[app/main] locale: Text info direction for en: ltr"}
+{"level":30,"time":"2025-11-26T17:22:59.870Z","msg":"[app/main] getSQLKey: using legacy key"}
+{"level":30,"time":"2025-11-26T17:22:59.871Z","msg":"[SystemTraySettingCache] getSystemTraySetting got value DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:22:59.871Z","msg":"[SystemTraySettingCache] getSystemTraySetting returning DoNotUseSystemTray"}
+{"level":30,"time":"2025-11-26T17:22:59.872Z","msg":"[app/main] app ready"}
+{"level":30,"time":"2025-11-26T17:22:59.872Z","msg":"[app/main] starting version 7.80.0"}
+{"level":30,"time":"2025-11-26T17:22:59.872Z","msg":"[app/main] media access status [object Undefined] [object Undefined] [object Undefined]"}
+{"level":30,"time":"2025-11-26T17:22:59.874Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:22:59.884Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:22:59.885Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:22:59.885Z","msg":"[app/main] got fast spellcheck setting true"}
+{"level":30,"time":"2025-11-26T17:22:59.885Z","msg":"[app/main] visibleOnAnyScreen(window): x=0, y=0, width=1256, height=660"}
+{"level":30,"time":"2025-11-26T17:22:59.885Z","msg":"[app/main] visibleOnAnyScreen(display #63): x=0, y=0, width=1280, height=720"}
+{"level":30,"time":"2025-11-26T17:22:59.886Z","msg":"[app/main] Initializing BrowserWindow config: {\"show\":false,\"width\":1256,\"height\":660,\"minWidth\":300,\"minHeight\":200,\"autoHideMenuBar\":false,\"titleBarStyle\":\"default\",\"backgroundColor\":\"#121212\",\"webPreferences\":{\"devTools\":false,\"spellcheck\":true,\"enablePreferredSizeMode\":true,\"nodeIntegration\":false,\"nodeIntegrationInWorker\":false,\"sandbox\":false,\"contextIsolation\":true,\"preload\":\"[REDACTED]/preload.wrapper.js\"},\"icon\":\"[REDACTED]/images/signal-logo-desktop-linux.png\",\"x\":0,\"y\":0}"}
+{"level":30,"time":"2025-11-26T17:22:59.912Z","msg":"[spell_check] spellcheck: user locales: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:22:59.912Z","msg":"[spell_check] spellcheck: available spellchecker languages: [\"af\",\"bg\",\"ca\",\"cs\",\"cy\",\"da\",\"de\",\"de-DE\",\"el\",\"en\",\"en-AU\",\"en-CA\",\"en-GB\",\"en-GB-oxendict\",\"en-US\",\"es\",\"es-419\",\"es-AR\",\"es-ES\",\"es-MX\",\"es-US\",\"et\",\"fa\",\"fo\",\"fr\",\"fr-FR\",\"he\",\"hi\",\"hr\",\"hu\",\"hy\",\"id\",\"it\",\"it-IT\",\"ko\",\"lt\",\"lv\",\"nb\",\"nl\",\"pl\",\"pt\",\"pt-BR\",\"pt-PT\",\"ro\",\"ru\",\"sh\",\"sk\",\"sl\",\"sq\",\"sr\",\"sv\",\"ta\",\"tg\",\"tr\",\"uk\",\"vi\"]"}
+{"level":30,"time":"2025-11-26T17:22:59.912Z","msg":"[spell_check] spellcheck: setting languages to: [\"en-US\",\"en\"]"}
+{"level":30,"time":"2025-11-26T17:23:00.092Z","msg":"[app/main] MainSQL: updateSchema:\n  Current user_version: 1540;\n  Most recent db schema: 1540;\n  SQLite version: 3.50.4;\n  SQLCipher version: 4.10.0 community;\n  (deprecated) schema_version: 581;\n"}
+{"level":30,"time":"2025-11-26T17:23:00.418Z","msg":"[app/main] got fast theme-setting value dark"}
+{"level":30,"time":"2025-11-26T17:23:00.454Z","msg":"[app/main] Updating BrowserWindow config: {\"maximized\":true,\"autoHideMenuBar\":false,\"fullscreen\":false,\"width\":1256,\"height\":660,\"x\":0,\"y\":0}"}
+{"level":30,"time":"2025-11-26T17:23:00.455Z","msg":"[base_config] config/set: Saving ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:23:00.466Z","msg":"[base_config] config/set: Saved ephemeral config to disk"}
+{"level":30,"time":"2025-11-26T17:23:00.913Z","msg":"[app/main] main window webContents did-finish-load"}
+{"level":30,"time":"2025-11-26T17:23:00.914Z","msg":"[app/main] showing main window"}
+{"level":30,"time":"2025-11-26T17:23:00.918Z","msg":"[SystemTrayService] System tray service: created"}
+{"level":30,"time":"2025-11-26T17:23:00.918Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was not a window, and now there is"}
+{"level":30,"time":"2025-11-26T17:23:00.918Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T17:23:00.918Z","msg":"[app/main] Begin ensuring permissions"}
+{"level":30,"time":"2025-11-26T17:23:00.920Z","msg":"[app/main] Ensuring file permissions for 4 files"}
+{"level":30,"time":"2025-11-26T17:23:00.921Z","msg":"[app/main] Finish ensuring permissions in 3ms"}
+{"level":30,"time":"2025-11-26T17:23:01.048Z","msg":"[PreventDisplaySleepService] Prevent display sleep service: allowing display sleep"}
+{"level":40,"time":"2025-11-26T17:23:01.051Z","msg":"[OptionalResourceService] loaded emoji-index-en.json from disk"}
+{"level":50,"time":"2025-11-26T17:23:01.473Z","msg":"[app/main] [updater] Error starting update checks: Error: ENOENT: no such file or directory, watch '/usr/lib/signal-desktop/.signal-postinst'\n    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)\n    at watch (node:fs:2549:36)\n    at initLinux ([REDACTED]/ts/updater/linux.main.js:93:28)\n    at Object.start ([REDACTED]/ts/updater/index.main.js:65:37)\n    at IpcMainImpl.readyForUpdates ([REDACTED]/app/main.main.js:829:19)\n    at Object.onceWrapper (node:events:634:26)\n    at IpcMainImpl.emit (node:events:519:28)\n    at Session.<anonymous> (node:electron/js2c/browser_init:2:106616)\n    at Session.emit (node:events:519:28)"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] App loaded - time: 1604"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] SQL init - time: 242"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] Preload Compile - time: 167"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] Preload - time: 469"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] WebSocket connect - time: 482"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] Processed count: 0"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] Messages per second: 0"}
+{"level":30,"time":"2025-11-26T17:23:01.475Z","msg":"[app/main] Top 10 queries by cumulative duration (ms) over last 1363ms during 'App Load': createOrUpdateItem: cumulative 30.56 | average: 6.11 | max: 10.49 | count: 5 ||| getAllKyberPreKeys: cumulative 10.04 | average: 10.04 | max: 10.04 | count: 1 ||| getAllStories: cumulative 3.21 | average: 3.21 | max: 3.21 | count: 1 ||| getAllStickers: cumulative 2 | average: 2 | max: 2 | count: 1 ||| getAllStoryDistributionsWithMembers: cumulative 1.62 | average: 1.62 | max: 1.62 | count: 1 ||| getAllPreKeys: cumulative 1.51 | average: 1.51 | max: 1.51 | count: 1 ||| cleanupCallHistoryMessages: cumulative 1.51 | average: 1.51 | max: 1.51 | count: 1 ||| getItemById: cumulative 1.47 | average: 0.29 | max: 0.89 | count: 5 ||| getAllConversations: cumulative 1.16 | average: 1.16 | max: 1.16 | count: 1 ||| getAllBadges: cumulative 0.91 | average: 0.91 | max: 0.91 | count: 1; Total cumulative duration of all SQL queries during this epoch: 63.05ms"}
+{"level":30,"time":"2025-11-26T20:41:41.718Z","msg":"[app/main] MainSQL: commitDecryptResult: Removed 1 kyberPreKeys"}
+{"level":30,"time":"2025-11-26T20:41:41.719Z","msg":"[app/main] MainSQL: commitDecryptResult: Removed 1 preKeys"}
+{"level":30,"time":"2025-11-26T20:54:42.303Z","msg":"[app/main] MainSQL: commitDecryptResult: Removed 1 kyberPreKeys"}
+{"level":30,"time":"2025-11-26T20:54:42.303Z","msg":"[app/main] MainSQL: commitDecryptResult: Removed 1 preKeys"}
+{"level":30,"time":"2025-11-26T23:37:54.739Z","msg":"[SystemTrayService] System tray service: setting unread count to 1"}
+{"level":30,"time":"2025-11-26T23:37:54.739Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-26T23:37:54.895Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-27T00:22:17.144Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-11-27T00:22:17.144Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-27T17:10:47.640Z","msg":"[SystemTrayService] System tray service: setting unread count to 2"}
+{"level":30,"time":"2025-11-27T17:10:47.640Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-27T17:10:48.301Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-11-27T17:10:48.301Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T04:42:45.089Z","msg":"[app/main] MainSQL: deleteSentProtoRecipient: Deleting proto payload for timestamp 1764202965369"}
+{"level":30,"time":"2025-11-29T05:33:39.219Z","msg":"[SystemTrayService] System tray service: setting unread count to 1"}
+{"level":30,"time":"2025-11-29T05:33:39.219Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T05:33:39.310Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-29T05:33:54.888Z","msg":"[SystemTrayService] System tray service: setting unread count to 2"}
+{"level":30,"time":"2025-11-29T05:33:54.888Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T05:33:54.978Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-29T05:34:07.180Z","msg":"[SystemTrayService] System tray service: setting unread count to 3"}
+{"level":30,"time":"2025-11-29T05:34:07.180Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T05:34:07.268Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-29T05:34:22.238Z","msg":"[SystemTrayService] System tray service: setting unread count to 4"}
+{"level":30,"time":"2025-11-29T05:34:22.238Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T05:34:22.328Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-29T05:34:36.674Z","msg":"[SystemTrayService] System tray service: setting unread count to 5"}
+{"level":30,"time":"2025-11-29T05:34:36.674Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-11-29T05:34:36.777Z","msg":"[permissions] Approving request for permission 'notifications'"}
+{"level":30,"time":"2025-11-29T06:15:59.891Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-11-29T06:15:59.891Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:49.396Z","msg":"[SystemTrayService] System tray service: setting unread count to 3"}
+{"level":30,"time":"2025-12-07T01:57:49.396Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:50.406Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-12-07T01:57:50.406Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:51.478Z","msg":"[SystemTrayService] System tray service: setting unread count to 2"}
+{"level":30,"time":"2025-12-07T01:57:51.478Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:52.488Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-12-07T01:57:52.488Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:53.499Z","msg":"[SystemTrayService] System tray service: setting unread count to 1"}
+{"level":30,"time":"2025-12-07T01:57:53.499Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:54.168Z","msg":"[SystemTrayService] System tray service: setting unread count to 3"}
+{"level":30,"time":"2025-12-07T01:57:54.168Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:54.508Z","msg":"[SystemTrayService] System tray service: setting unread count to 2"}
+{"level":30,"time":"2025-12-07T01:57:54.508Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:55.518Z","msg":"[SystemTrayService] System tray service: setting unread count to 1"}
+{"level":30,"time":"2025-12-07T01:57:55.518Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T01:57:56.557Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-12-07T01:57:56.557Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:07:34.228Z","msg":"[SystemTrayService] System tray service: setting unread count to 2"}
+{"level":30,"time":"2025-12-07T20:07:34.228Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:07:34.237Z","msg":"[app/main] MainSQL: dequeueOldestSyncTasks: Deleted 7 expired sync tasks"}
+{"level":30,"time":"2025-12-07T20:07:35.036Z","msg":"[SystemTrayService] System tray service: setting unread count to 1"}
+{"level":30,"time":"2025-12-07T20:07:35.037Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:13:07.676Z","msg":"[SystemTrayService] System tray service: setting unread count to 0"}
+{"level":30,"time":"2025-12-07T20:13:07.677Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:14:56.869Z","msg":"[app/main] close event {\"readyForShutdown\":false,\"shouldQuit\":false}"}
+{"level":30,"time":"2025-12-07T20:14:56.870Z","msg":"[app/main] maybeRequestCloseConfirmation: Checking to see if close confirmation is needed"}
+{"level":30,"time":"2025-12-07T20:14:56.872Z","msg":"[app/main] maybeRequestCloseConfirmation: Response received"}
+{"level":30,"time":"2025-12-07T20:14:56.873Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:14:56.874Z","msg":"[app/main] requestShutdown: Requesting close of mainWindow..."}
+{"level":30,"time":"2025-12-07T20:14:56.903Z","msg":"[app/main] requestShutdown: Response received"}
+{"level":30,"time":"2025-12-07T20:14:56.924Z","msg":"[app/main] before-quit event {\"readyForShutdown\":true,\"shouldQuit\":false,\"hasEventBeenPrevented\":false,\"windowCount\":1,\"mainWindowExists\":true,\"mainWindowIsFullScreen\":false}"}
+{"level":30,"time":"2025-12-07T20:14:56.924Z","msg":"[SystemTrayService] System tray service: markShouldQuit"}
+{"level":30,"time":"2025-12-07T20:14:56.924Z","msg":"[app/main] close event {\"readyForShutdown\":true,\"shouldQuit\":true}"}
+{"level":30,"time":"2025-12-07T20:14:56.927Z","msg":"[app/main] main window closed event"}
+{"level":30,"time":"2025-12-07T20:14:56.927Z","msg":"[SystemTrayService] System tray service: updating main window. Previously, there was a window, and now there is not"}
+{"level":30,"time":"2025-12-07T20:14:56.927Z","msg":"[SystemTrayService] System tray service: rendering no tray"}
+{"level":30,"time":"2025-12-07T20:14:56.927Z","msg":"[app/main] will-quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
+{"level":30,"time":"2025-12-07T20:14:56.927Z","msg":"[app/main] quit event {\"hasEventBeenPrevented\":false,\"windowCount\":0,\"mainWindowExists\":false}"}
